@@ -1,0 +1,10 @@
+{
+  "robotName": "NOVA",
+  "port": 3838,
+  "discoveryPort": 3839,
+  "aiProvider": "auto",
+  "geminiApiKey": "",
+  "geminiModel": "gemini-2.5-flash",
+  "ollamaUrl": "http://127.0.0.1:11434",
+  "ollamaModel": "llama3.2"
+}

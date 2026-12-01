@@ -1,0 +1,15 @@
+{
+  "name": "nova-robot-pc-agent",
+  "version": "1.0.0",
+  "description": "Lightweight Windows PC Companion Agent for Nova Robot Android Tablet Launcher",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "tray": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/tray.ps1",
+    "usb": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/usb-connect.ps1"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

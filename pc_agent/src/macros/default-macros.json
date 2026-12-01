@@ -1,0 +1,28 @@
+[
+  { "id": "open_chrome", "label": "Chrome", "icon": "public", "color": "#4285F4", "page": "work", "type": "action" },
+  { "id": "open_vscode", "label": "VS Code", "icon": "code", "color": "#007ACC", "page": "work", "type": "action" },
+  { "id": "open_terminal", "label": "Terminal", "icon": "terminal", "color": "#10B981", "page": "work", "type": "action" },
+  { "id": "screenshot", "label": "Snip", "icon": "screenshot", "color": "#8B5CF6", "page": "work", "type": "action" },
+  { "id": "alt_tab", "label": "Alt+Tab", "icon": "swap_horiz", "color": "#38BDF8", "page": "work", "type": "hotkey" },
+  { "id": "ctrl_shift_t", "label": "Reopen Tab", "icon": "restore", "color": "#6366F1", "page": "work", "type": "hotkey" },
+  { "id": "switch_lang", "label": "AR/EN Lang", "icon": "translate", "color": "#14B8A6", "page": "work", "type": "hotkey" },
+  { "id": "open_spacedesk", "label": "Spacedesk", "icon": "monitor", "color": "#EC4899", "page": "work", "type": "action" },
+
+  { "id": "open_youtube", "label": "YouTube", "icon": "play_circle", "color": "#FF0000", "page": "media", "type": "action" },
+  { "id": "open_spotify", "label": "Spotify", "icon": "music_note", "color": "#1DB954", "page": "media", "type": "action" },
+  { "id": "media_playpause", "label": "Play/Pause", "icon": "play_arrow", "color": "#22D3EE", "page": "media", "type": "media" },
+  { "id": "media_next", "label": "Next", "icon": "skip_next", "color": "#3B82F6", "page": "media", "type": "media" },
+  { "id": "media_prev", "label": "Prev", "icon": "skip_previous", "color": "#3B82F6", "page": "media", "type": "media" },
+  { "id": "vol_mute", "label": "Mute Audio", "icon": "volume_off", "color": "#F43F5E", "page": "media", "type": "media" },
+  { "id": "mute_mic", "label": "Mute Mic", "icon": "mic_off", "color": "#EF4444", "page": "media", "type": "hotkey" },
+  { "id": "vol_up", "label": "Vol+", "icon": "volume_up", "color": "#10B981", "page": "media", "type": "media" },
+
+  { "id": "minimize_all", "label": "Desktop", "icon": "desktop_windows", "color": "#06B6D4", "page": "system", "type": "action" },
+  { "id": "open_taskmgr", "label": "Task Mgr", "icon": "memory", "color": "#F97316", "page": "system", "type": "action" },
+  { "id": "open_explorer", "label": "Explorer", "icon": "folder", "color": "#EAB308", "page": "system", "type": "action" },
+  { "id": "open_calc", "label": "Calc", "icon": "calculate", "color": "#64748B", "page": "system", "type": "action" },
+  { "id": "lock_pc", "label": "Lock PC", "icon": "lock", "color": "#F59E0B", "page": "system", "type": "action" },
+  { "id": "sleep_display", "label": "Sleep Screen", "icon": "bedtime", "color": "#8B5CF6", "page": "system", "type": "action" },
+  { "id": "copy", "label": "Copy", "icon": "content_copy", "color": "#0EA5E9", "page": "system", "type": "hotkey" },
+  { "id": "paste", "label": "Paste", "icon": "content_paste", "color": "#22C55E", "page": "system", "type": "hotkey" }
+]
